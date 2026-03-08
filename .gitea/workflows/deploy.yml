@@ -23,7 +23,7 @@ jobs:
       - name: List built files
         run: |
             echo "Out"
-            ls -la packages
+            ls -la output
 
       - name: Uploading results...
         run: |
